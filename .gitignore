@@ -1,0 +1,73 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.csproj.user
+*.claudiaideconfig
+# Build outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# npm/node
+node_modules/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IIS Express
+/.vs/**/applicationhost.config
+
+# User-specific files
+secrets.json
+appsettings.Development.json
+*.Local.json
+
+# generated files
+wwwroot/lib/
+
+# JetBrains Rider
+.idea/
+
+# Sonar
+.sonar/
+
+# Coverage
+coverage*/
+
+# dotnet tool
+.tools/
+
+# Debug
+*.pdb
+
+# Others
+*.swp
+*.tmp
+
+# Migrations should be kept in source control; do not ignore Migrations folder globally
+# If you have local database files, include them in the ignore list above
